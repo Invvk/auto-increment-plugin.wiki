@@ -15,3 +15,5 @@ Note: `aip.version.full` depends whether you enabled `commit` or/and `patch`
  - `aip.git.commit.cut`: **displays commit name but after it length was reduced by `commitLength` option** (default: 7)
  - `aip.git.time`: **displays commit time**
  - `aip.git.branch`: **displays commit's branch**
+
+**NOTE: THIS PLUGIN ONLY GRABS THE LATEST COMMIT FROM THE CURRENT BRANCH**
