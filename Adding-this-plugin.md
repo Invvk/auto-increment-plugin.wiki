@@ -1,4 +1,4 @@
-To save you the headache, this plugin has been deployed in [maven central](https://search.maven.org/artifact/io.github.invvk/auto-increment-plugin/1.1.0/maven-plugin)<br>
+To save you the headache, this plugin has been deployed in [maven central](https://search.maven.org/artifact/io.github.invvk/auto-increment-plugin/1.1.1/maven-plugin)<br>
  so no extra configuration needed! all you have to do is to add this plugin in `<build>`. <br>
 and replace `VERSION` with the version that is appearing up in badge and remove the `v`.
 
