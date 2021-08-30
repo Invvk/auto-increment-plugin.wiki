@@ -23,7 +23,7 @@
 > DEFAULT: **7** <br>
 > REQUIRED: **NO** <br>
 
-### In versions `1.0.1`,`1.0.0`:
+ **In versions `1.0.1`,`1.0.0`:**
    - `hashMode`: defines the length of the commit hash, it has two options either `SHORT` or `LONG`
      - in `1.0.1` the default is `SHORT`
      - in `1.0.0` the default is `LONG`
@@ -35,7 +35,7 @@
 > DEFAULT: **false** <br>
 > REQUIRED: **NO** <br>
 
-### In versions `1.0.1`,`1.0.0`:
+**In versions `1.0.1`,`1.0.0`:**
    - `includeHash`: Should the plugin include current commit hash in 
       - `aip.version.full` in `1.0.1` ?
       - `autoincrement.version` in `1.0.0` ?
@@ -48,10 +48,10 @@
 > DEFAULT: **false** <br>
 > REQUIRED: **NO** <br>
 
-### In versions `1.0.1`,`1.0.0`:
+**In versions `1.0.1`,`1.0.0`:**
    - `includePatch`: Should the plugin include current build patch in 
-      - `aip.version.full` in `1.0.1` ?
-      - `autoincrement.version` in `1.0.0` ?
+      - `aip.version.full` in version `1.0.1`
+      - `autoincrement.version` in version `1.0.0`
      > REQUIRED: **NO**
      > DEFAULT: **false**
 
