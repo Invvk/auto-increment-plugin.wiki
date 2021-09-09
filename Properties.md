@@ -4,7 +4,7 @@ There are 2 types of properties, `aip.version.{NAME}` and `aip.git.{NAME}`. <br>
 - git property contains information about commit name, time, and current branch.
 ## version
  - `aip.version.major`: **displays major version X.0.0**
- - `aip.version.minor`: **displays minor version 0.X.X**
+ - `aip.version.minor`: **displays minor version 0.X.0**
  - `aip.version.patch`: **display patch version 0.0.X**
  - `aip.version.full`: **displays all the above combined as {major}.{minor}.{patch}**. 
 
